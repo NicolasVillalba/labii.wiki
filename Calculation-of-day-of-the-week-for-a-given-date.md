@@ -15,10 +15,10 @@ Here is a standard method suitable for mental computation:
 3. Add the day of the month.
 4. Add the month's key value: JFM AMJ JAS OND 144 025 036 146
 5. Subtract 1 for January or February of a leap year.
-6. For a Gregorian date, add 0 for 1900's, 6 for 2000's, 4 for 1700's, 2 for 1800's; for other years, add or 2. 7. subtract multiples of 400.
-8. For a Julian date, add 1 for 1700's, and 1 for every additional century you go back.
-9. Add the last two digits of the year.
-10. Divide by 7 and take the remainder.
+6. For a Gregorian date, add 0 for 1900's, 6 for 2000's, 4 for 1700's, 2 for 1800's; for other years, add or subtract multiples of 400.
+7. For a Julian date, add 1 for 1700's, and 1 for every additional century you go back.
+8. Add the last two digits of the year.
+9. Divide by 7 and take the remainder.
 
 [How to Calculate the Day of the Week]
 (http://www.wikihow.com/Calculate-the-Day-of-the-Week)

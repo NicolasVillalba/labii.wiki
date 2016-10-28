@@ -27,3 +27,5 @@ Here is a standard method suitable for mental computation:
 (https://cs.uwaterloo.ca/~alopez-o/math-faq/node73.html)
 
 [from wikipedia](https://en.wikipedia.org/wiki/Determination_of_the_day_of_the_week)
+
+[http://blog.artofmemory.com/how-to-calculate-the-day-of-the-week-4203.html](mental memory method)
